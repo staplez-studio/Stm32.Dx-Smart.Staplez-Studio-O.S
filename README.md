@@ -1,4 +1,5 @@
-Missing parts like a fuse this is work in progress lots of missing things actually. 
+Missing parts like a fuse amongst other things this is work in progress lots of missing code/parts actually.
+and ill be revisiting this in the next weeks to come , I'm multi tasking ample amounts of things in my life and will get around to what I can when I can. 11.29.26
 <p align="center">
   <img src="https://github.com/staplez-studio/BluePill_Extra_Applications/blob/main/github-banner-1024x512.png?raw=true" alt="Staplez Studio Banner" width="85%" />
 </p>
